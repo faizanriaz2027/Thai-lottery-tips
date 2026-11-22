@@ -2,13 +2,14 @@
  "draw_date": "2026-12-01",
  "status": "ready",
  "collect_from": "2026-11-01",
- "updated_at": "2026-11-21T09:49+07:00",
+ "updated_at": "2026-11-22T09:50+07:00",
  "days_collected": [
   "2026-11-20",
-  "2026-11-21"
+  "2026-11-21",
+  "2026-11-22"
  ],
- "voices_total": 67,
- "voices_counted": 61,
+ "voices_total": 93,
+ "voices_counted": 87,
  "weights": {
   "tipster": 3,
   "site": 2,
@@ -19,15 +20,16 @@
   "up_digits": [
    {
     "n": "3",
-    "count": 11,
+    "count": 12,
     "sites": 6,
-    "days": 2,
-    "weight": 47,
+    "days": 3,
+    "weight": 51,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 9,
-     "2026-11-21": 11
+     "2026-11-21": 11,
+     "2026-11-22": 8
     },
     "rating": 100,
     "past": {
@@ -37,37 +39,19 @@
     }
    },
    {
-    "n": "2",
-    "count": 10,
-    "sites": 5,
-    "days": 2,
-    "weight": 42,
-    "first_seen": "2026-11-20",
-    "new": false,
-    "by_day": {
-     "2026-11-20": 9,
-     "2026-11-21": 10
-    },
-    "rating": 89,
-    "past": {
-     "times": 70,
-     "last": "2026-09-01",
-     "of": 265
-    }
-   },
-   {
     "n": "7",
-    "count": 10,
-    "sites": 5,
-    "days": 2,
-    "weight": 42,
+    "count": 11,
+    "sites": 6,
+    "days": 3,
+    "weight": 48,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 9,
-     "2026-11-21": 10
+     "2026-11-21": 10,
+     "2026-11-22": 7
     },
-    "rating": 89,
+    "rating": 94,
     "past": {
      "times": 76,
      "last": "2026-10-01",
@@ -75,18 +59,39 @@
     }
    },
    {
-    "n": "5",
-    "count": 9,
+    "n": "2",
+    "count": 10,
     "sites": 5,
-    "days": 2,
-    "weight": 39,
+    "days": 3,
+    "weight": 43,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 9,
+     "2026-11-21": 10,
+     "2026-11-22": 6
+    },
+    "rating": 84,
+    "past": {
+     "times": 70,
+     "last": "2026-09-01",
+     "of": 265
+    }
+   },
+   {
+    "n": "5",
+    "count": 10,
+    "sites": 5,
+    "days": 3,
+    "weight": 43,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 8,
-     "2026-11-21": 9
+     "2026-11-21": 9,
+     "2026-11-22": 5
     },
-    "rating": 83,
+    "rating": 84,
     "past": {
      "times": 76,
      "last": "2026-11-16",
@@ -94,37 +99,19 @@
     }
    },
    {
-    "n": "9",
-    "count": 8,
-    "sites": 5,
-    "days": 2,
-    "weight": 36,
-    "first_seen": "2026-11-20",
-    "new": false,
-    "by_day": {
-     "2026-11-20": 7,
-     "2026-11-21": 8
-    },
-    "rating": 77,
-    "past": {
-     "times": 70,
-     "last": "2026-08-01",
-     "of": 265
-    }
-   },
-   {
     "n": "6",
-    "count": 6,
-    "sites": 4,
-    "days": 2,
-    "weight": 28,
+    "count": 8,
+    "sites": 6,
+    "days": 3,
+    "weight": 39,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 5,
-     "2026-11-21": 6
+     "2026-11-21": 6,
+     "2026-11-22": 5
     },
-    "rating": 60,
+    "rating": 76,
     "past": {
      "times": 86,
      "last": "2026-11-16",
@@ -133,17 +120,18 @@
    },
    {
     "n": "0",
-    "count": 7,
-    "sites": 2,
-    "days": 2,
-    "weight": 27,
+    "count": 9,
+    "sites": 4,
+    "days": 3,
+    "weight": 38,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 7,
-     "2026-11-21": 7
+     "2026-11-21": 7,
+     "2026-11-22": 5
     },
-    "rating": 57,
+    "rating": 75,
     "past": {
      "times": 74,
      "last": "2026-10-01",
@@ -151,18 +139,39 @@
     }
    },
    {
+    "n": "9",
+    "count": 8,
+    "sites": 5,
+    "days": 3,
+    "weight": 37,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 7,
+     "2026-11-21": 8,
+     "2026-11-22": 2
+    },
+    "rating": 73,
+    "past": {
+     "times": 70,
+     "last": "2026-08-01",
+     "of": 265
+    }
+   },
+   {
     "n": "1",
-    "count": 6,
+    "count": 7,
     "sites": 3,
-    "days": 2,
-    "weight": 26,
+    "days": 3,
+    "weight": 30,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 6,
-     "2026-11-21": 6
+     "2026-11-21": 6,
+     "2026-11-22": 5
     },
-    "rating": 55,
+    "rating": 59,
     "past": {
      "times": 65,
      "last": "2026-10-01",
@@ -171,17 +180,18 @@
    },
    {
     "n": "8",
-    "count": 5,
+    "count": 6,
     "sites": 3,
-    "days": 2,
-    "weight": 23,
+    "days": 3,
+    "weight": 27,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 5,
-     "2026-11-21": 5
+     "2026-11-21": 5,
+     "2026-11-22": 6
     },
-    "rating": 49,
+    "rating": 53,
     "past": {
      "times": 65,
      "last": "2026-06-16",
@@ -190,17 +200,18 @@
    },
    {
     "n": "4",
-    "count": 4,
+    "count": 5,
     "sites": 3,
-    "days": 2,
-    "weight": 20,
+    "days": 3,
+    "weight": 24,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 2,
-     "2026-11-21": 4
+     "2026-11-21": 4,
+     "2026-11-22": 3
     },
-    "rating": 43,
+    "rating": 47,
     "past": {
      "times": 67,
      "last": "2026-11-16",
@@ -213,13 +224,14 @@
     "n": "475",
     "count": 3,
     "sites": 2,
-    "days": 2,
-    "weight": 15,
+    "days": 3,
+    "weight": 16,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 1,
-     "2026-11-21": 3
+     "2026-11-21": 3,
+     "2026-11-22": 1
     },
     "rating": 100,
     "past": {
@@ -233,15 +245,16 @@
     "n": "029",
     "count": 2,
     "sites": 2,
-    "days": 2,
-    "weight": 12,
+    "days": 3,
+    "weight": 13,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 2,
-     "2026-11-21": 2
+     "2026-11-21": 2,
+     "2026-11-22": 1
     },
-    "rating": 80,
+    "rating": 81,
     "past": {
      "times": 0,
      "last": "",
@@ -250,18 +263,40 @@
     }
    },
    {
-    "n": "274",
+    "n": "224",
     "count": 2,
     "sites": 2,
-    "days": 2,
-    "weight": 12,
+    "days": 3,
+    "weight": 13,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 1,
-     "2026-11-21": 2
+     "2026-11-21": 1,
+     "2026-11-22": 2
     },
-    "rating": 80,
+    "rating": 81,
+    "past": {
+     "times": 1,
+     "last": "2017-09-01",
+     "of": 265,
+     "any_order": 2
+    }
+   },
+   {
+    "n": "274",
+    "count": 2,
+    "sites": 2,
+    "days": 3,
+    "weight": 13,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 1,
+     "2026-11-21": 2,
+     "2026-11-22": 2
+    },
+    "rating": 81,
     "past": {
      "times": 0,
      "last": "",
@@ -273,15 +308,16 @@
     "n": "517",
     "count": 2,
     "sites": 2,
-    "days": 2,
-    "weight": 12,
+    "days": 3,
+    "weight": 13,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 2,
-     "2026-11-21": 2
+     "2026-11-21": 2,
+     "2026-11-22": 1
     },
-    "rating": 80,
+    "rating": 81,
     "past": {
      "times": 1,
      "last": "2021-07-01",
@@ -290,18 +326,40 @@
     }
    },
    {
+    "n": "615",
+    "count": 2,
+    "sites": 2,
+    "days": 3,
+    "weight": 13,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 1,
+     "2026-11-21": 1,
+     "2026-11-22": 2
+    },
+    "rating": 81,
+    "past": {
+     "times": 1,
+     "last": "2026-08-16",
+     "of": 265,
+     "any_order": 1
+    }
+   },
+   {
     "n": "651",
     "count": 2,
     "sites": 2,
-    "days": 2,
-    "weight": 12,
+    "days": 3,
+    "weight": 13,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 2,
-     "2026-11-21": 2
+     "2026-11-21": 2,
+     "2026-11-22": 2
     },
-    "rating": 80,
+    "rating": 81,
     "past": {
      "times": 0,
      "last": "",
@@ -310,38 +368,19 @@
     }
    },
    {
-    "n": "751",
-    "count": 2,
-    "sites": 2,
-    "days": 2,
-    "weight": 12,
-    "first_seen": "2026-11-20",
-    "new": false,
-    "by_day": {
-     "2026-11-20": 1,
-     "2026-11-21": 2
-    },
-    "rating": 80,
-    "past": {
-     "times": 0,
-     "last": "",
-     "of": 265,
-     "any_order": 2
-    }
-   },
-   {
     "n": "782",
     "count": 2,
     "sites": 2,
-    "days": 2,
-    "weight": 12,
+    "days": 3,
+    "weight": 13,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 2,
-     "2026-11-21": 2
+     "2026-11-21": 2,
+     "2026-11-22": 2
     },
-    "rating": 80,
+    "rating": 81,
     "past": {
      "times": 1,
      "last": "2023-08-16",
@@ -350,80 +389,83 @@
     }
    },
    {
-    "n": "015",
-    "count": 1,
-    "sites": 1,
+    "n": "479",
+    "count": 2,
+    "sites": 2,
     "days": 2,
-    "weight": 7,
-    "first_seen": "2026-11-20",
+    "weight": 12,
+    "first_seen": "2026-11-21",
     "new": false,
     "by_day": {
-     "2026-11-20": 1,
-     "2026-11-21": 1
+     "2026-11-20": 0,
+     "2026-11-21": 1,
+     "2026-11-22": 2
     },
-    "rating": 47,
+    "rating": 75,
     "past": {
-     "times": 0,
-     "last": "",
+     "times": 1,
+     "last": "2026-08-01",
      "of": 265,
      "any_order": 2
     }
    },
    {
-    "n": "017",
-    "count": 1,
-    "sites": 1,
+    "n": "654",
+    "count": 2,
+    "sites": 2,
     "days": 2,
-    "weight": 7,
-    "first_seen": "2026-11-20",
+    "weight": 12,
+    "first_seen": "2026-11-21",
     "new": false,
     "by_day": {
-     "2026-11-20": 1,
-     "2026-11-21": 1
+     "2026-11-20": 0,
+     "2026-11-21": 1,
+     "2026-11-22": 2
     },
-    "rating": 47,
+    "rating": 75,
     "past": {
-     "times": 0,
-     "last": "",
+     "times": 1,
+     "last": "2026-11-16",
      "of": 265,
-     "any_order": 1
-    }
-   },
-   {
-    "n": "018",
-    "count": 1,
-    "sites": 1,
-    "days": 2,
-    "weight": 7,
-    "first_seen": "2026-11-20",
-    "new": false,
-    "by_day": {
-     "2026-11-20": 1,
-     "2026-11-21": 1
-    },
-    "rating": 47,
-    "past": {
-     "times": 0,
-     "last": "",
-     "of": 265,
-     "any_order": 0
+     "any_order": 3
     }
    }
   ],
   "down_digits": [
    {
-    "n": "5",
-    "count": 3,
+    "n": "2",
+    "count": 4,
     "sites": 2,
-    "days": 2,
-    "weight": 15,
+    "days": 3,
+    "weight": 19,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 3,
-     "2026-11-21": 3
+     "2026-11-21": 3,
+     "2026-11-22": 4
     },
     "rating": 100,
+    "past": {
+     "times": 50,
+     "last": "2026-07-01",
+     "of": 265
+    }
+   },
+   {
+    "n": "5",
+    "count": 3,
+    "sites": 2,
+    "days": 3,
+    "weight": 16,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 3,
+     "2026-11-21": 3,
+     "2026-11-22": 3
+    },
+    "rating": 84,
     "past": {
      "times": 56,
      "last": "2026-08-16",
@@ -434,15 +476,16 @@
     "n": "1",
     "count": 3,
     "sites": 1,
-    "days": 2,
-    "weight": 13,
+    "days": 3,
+    "weight": 14,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 3,
-     "2026-11-21": 3
+     "2026-11-21": 3,
+     "2026-11-22": 3
     },
-    "rating": 87,
+    "rating": 74,
     "past": {
      "times": 41,
      "last": "2026-07-16",
@@ -450,21 +493,22 @@
     }
    },
    {
-    "n": "2",
-    "count": 3,
-    "sites": 1,
-    "days": 2,
+    "n": "9",
+    "count": 2,
+    "sites": 2,
+    "days": 3,
     "weight": 13,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
-     "2026-11-20": 3,
-     "2026-11-21": 3
+     "2026-11-20": 1,
+     "2026-11-21": 1,
+     "2026-11-22": 2
     },
-    "rating": 87,
+    "rating": 68,
     "past": {
-     "times": 50,
-     "last": "2026-07-01",
+     "times": 56,
+     "last": "2026-08-01",
      "of": 265
     }
    },
@@ -472,15 +516,16 @@
     "n": "0",
     "count": 2,
     "sites": 1,
-    "days": 2,
-    "weight": 10,
+    "days": 3,
+    "weight": 11,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 2,
-     "2026-11-21": 2
+     "2026-11-21": 2,
+     "2026-11-22": 2
     },
-    "rating": 67,
+    "rating": 58,
     "past": {
      "times": 53,
      "last": "2026-11-16",
@@ -491,15 +536,16 @@
     "n": "3",
     "count": 1,
     "sites": 1,
-    "days": 2,
-    "weight": 7,
+    "days": 3,
+    "weight": 8,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 1,
-     "2026-11-21": 1
+     "2026-11-21": 1,
+     "2026-11-22": 1
     },
-    "rating": 47,
+    "rating": 42,
     "past": {
      "times": 47,
      "last": "2026-08-16",
@@ -510,15 +556,16 @@
     "n": "7",
     "count": 1,
     "sites": 1,
-    "days": 2,
-    "weight": 7,
+    "days": 3,
+    "weight": 8,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 1,
-     "2026-11-21": 1
+     "2026-11-21": 1,
+     "2026-11-22": 1
     },
-    "rating": 47,
+    "rating": 42,
     "past": {
      "times": 49,
      "last": "2026-10-01",
@@ -526,39 +573,81 @@
     }
    },
    {
-    "n": "9",
+    "n": "6",
     "count": 1,
     "sites": 1,
-    "days": 2,
-    "weight": 7,
-    "first_seen": "2026-11-20",
-    "new": false,
+    "days": 1,
+    "weight": 6,
+    "first_seen": "2026-11-22",
+    "new": true,
     "by_day": {
-     "2026-11-20": 1,
-     "2026-11-21": 1
+     "2026-11-20": 0,
+     "2026-11-21": 0,
+     "2026-11-22": 1
     },
-    "rating": 47,
+    "rating": 32,
     "past": {
-     "times": 56,
-     "last": "2026-08-01",
+     "times": 57,
+     "last": "2026-11-16",
      "of": 265
     }
    }
   ],
   "down_pairs": [
    {
-    "n": "29",
-    "count": 4,
+    "n": "43",
+    "count": 5,
     "sites": 3,
-    "days": 2,
-    "weight": 20,
+    "days": 3,
+    "weight": 24,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 2,
+     "2026-11-21": 3,
+     "2026-11-22": 4
+    },
+    "rating": 100,
+    "past": {
+     "times": 2,
+     "last": "2026-05-02",
+     "of": 265
+    }
+   },
+   {
+    "n": "36",
+    "count": 4,
+    "sites": 4,
+    "days": 3,
+    "weight": 23,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 3,
-     "2026-11-21": 4
+     "2026-11-21": 3,
+     "2026-11-22": 2
     },
-    "rating": 100,
+    "rating": 96,
+    "past": {
+     "times": 3,
+     "last": "2025-04-01",
+     "of": 265
+    }
+   },
+   {
+    "n": "29",
+    "count": 4,
+    "sites": 3,
+    "days": 3,
+    "weight": 21,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 3,
+     "2026-11-21": 4,
+     "2026-11-22": 2
+    },
+    "rating": 88,
     "past": {
      "times": 3,
      "last": "2021-07-01",
@@ -566,18 +655,59 @@
     }
    },
    {
+    "n": "31",
+    "count": 4,
+    "sites": 3,
+    "days": 3,
+    "weight": 21,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 2,
+     "2026-11-21": 2,
+     "2026-11-22": 3
+    },
+    "rating": 88,
+    "past": {
+     "times": 3,
+     "last": "2025-09-01",
+     "of": 265
+    }
+   },
+   {
+    "n": "02",
+    "count": 4,
+    "sites": 2,
+    "days": 3,
+    "weight": 19,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 3,
+     "2026-11-21": 3,
+     "2026-11-22": 3
+    },
+    "rating": 79,
+    "past": {
+     "times": 5,
+     "last": "2026-01-17",
+     "of": 265
+    }
+   },
+   {
     "n": "37",
     "count": 4,
     "sites": 2,
-    "days": 2,
-    "weight": 18,
+    "days": 3,
+    "weight": 19,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 4,
-     "2026-11-21": 3
+     "2026-11-21": 3,
+     "2026-11-22": 2
     },
-    "rating": 90,
+    "rating": 79,
     "past": {
      "times": 3,
      "last": "2025-11-16",
@@ -588,15 +718,16 @@
     "n": "54",
     "count": 4,
     "sites": 2,
-    "days": 2,
-    "weight": 18,
+    "days": 3,
+    "weight": 19,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 4,
-     "2026-11-21": 4
+     "2026-11-21": 4,
+     "2026-11-22": 1
     },
-    "rating": 90,
+    "rating": 79,
     "past": {
      "times": 1,
      "last": "2025-03-01",
@@ -604,135 +735,62 @@
     }
    },
    {
-    "n": "36",
+    "n": "05",
     "count": 3,
     "sites": 3,
-    "days": 2,
-    "weight": 17,
-    "first_seen": "2026-11-20",
-    "new": false,
-    "by_day": {
-     "2026-11-20": 3,
-     "2026-11-21": 3
-    },
-    "rating": 85,
-    "past": {
-     "times": 3,
-     "last": "2025-04-01",
-     "of": 265
-    }
-   },
-   {
-    "n": "02",
-    "count": 3,
-    "sites": 2,
-    "days": 2,
-    "weight": 15,
-    "first_seen": "2026-11-20",
-    "new": false,
-    "by_day": {
-     "2026-11-20": 3,
-     "2026-11-21": 3
-    },
-    "rating": 75,
-    "past": {
-     "times": 5,
-     "last": "2026-01-17",
-     "of": 265
-    }
-   },
-   {
-    "n": "21",
-    "count": 3,
-    "sites": 2,
-    "days": 2,
-    "weight": 15,
-    "first_seen": "2026-11-20",
-    "new": false,
-    "by_day": {
-     "2026-11-20": 2,
-     "2026-11-21": 3
-    },
-    "rating": 75,
-    "past": {
-     "times": 2,
-     "last": "2024-12-16",
-     "of": 265
-    }
-   },
-   {
-    "n": "30",
-    "count": 3,
-    "sites": 2,
-    "days": 2,
-    "weight": 15,
-    "first_seen": "2026-11-20",
-    "new": false,
-    "by_day": {
-     "2026-11-20": 2,
-     "2026-11-21": 3
-    },
-    "rating": 75,
-    "past": {
-     "times": 2,
-     "last": "2023-06-16",
-     "of": 265
-    }
-   },
-   {
-    "n": "43",
-    "count": 3,
-    "sites": 2,
-    "days": 2,
-    "weight": 15,
-    "first_seen": "2026-11-20",
-    "new": false,
-    "by_day": {
-     "2026-11-20": 2,
-     "2026-11-21": 3
-    },
-    "rating": 75,
-    "past": {
-     "times": 2,
-     "last": "2026-05-02",
-     "of": 265
-    }
-   },
-   {
-    "n": "47",
-    "count": 3,
-    "sites": 2,
-    "days": 2,
-    "weight": 15,
+    "days": 3,
+    "weight": 18,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 1,
-     "2026-11-21": 3
+     "2026-11-21": 1,
+     "2026-11-22": 3
     },
     "rating": 75,
     "past": {
-     "times": 3,
-     "last": "2026-04-01",
+     "times": 1,
+     "last": "2021-04-01",
      "of": 265
     }
    },
    {
-    "n": "59",
+    "n": "20",
     "count": 3,
-    "sites": 2,
-    "days": 2,
-    "weight": 15,
+    "sites": 3,
+    "days": 3,
+    "weight": 18,
     "first_seen": "2026-11-20",
     "new": false,
     "by_day": {
      "2026-11-20": 2,
-     "2026-11-21": 3
+     "2026-11-21": 2,
+     "2026-11-22": 2
     },
     "rating": 75,
     "past": {
      "times": 3,
-     "last": "2024-10-01",
+     "last": "2025-06-01",
+     "of": 265
+    }
+   },
+   {
+    "n": "35",
+    "count": 3,
+    "sites": 3,
+    "days": 3,
+    "weight": 18,
+    "first_seen": "2026-11-20",
+    "new": false,
+    "by_day": {
+     "2026-11-20": 1,
+     "2026-11-21": 2,
+     "2026-11-22": 1
+    },
+    "rating": 75,
+    "past": {
+     "times": 2,
+     "last": "2017-05-02",
      "of": 265
     }
    }
@@ -2891,6 +2949,961 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-11-22",
+   "updated_at": "2026-11-22T09:50+07:00",
+   "sources": [
+    {
+     "url": "https://thairesults.com/predictions",
+     "name": "Thai Lotto Predictions 01 December 2026 | 3UP & 2D VIP Tips",
+     "ok": true,
+     "voices": [
+      {
+       "name": "Abdul",
+       "up_digits": [
+        "0",
+        "5",
+        "1"
+       ],
+       "up_sets": [
+        "015",
+        "024",
+        "529",
+        "513",
+        "524",
+        "029",
+        "526",
+        "517",
+        "027",
+        "018"
+       ],
+       "down_digits": [
+        "1",
+        "5"
+       ],
+       "down_pairs": [
+        "15",
+        "17",
+        "11"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/predictions"
+      },
+      {
+       "name": "Hakeem",
+       "up_digits": [
+        "3",
+        "2",
+        "0"
+       ],
+       "up_sets": [
+        "156",
+        "516",
+        "561",
+        "651",
+        "165",
+        "615",
+        "320",
+        "230",
+        "302",
+        "032"
+       ],
+       "down_digits": [
+        "0",
+        "2"
+       ],
+       "down_pairs": [
+        "15",
+        "56",
+        "32"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/predictions"
+      },
+      {
+       "name": "Nafees",
+       "up_digits": [
+        "1",
+        "0",
+        "9"
+       ],
+       "up_sets": [
+        "019",
+        "910",
+        "901",
+        "512",
+        "935",
+        "647",
+        "385",
+        "203",
+        "112",
+        "209"
+       ],
+       "down_digits": [
+        "1",
+        "2"
+       ],
+       "down_pairs": [
+        "87",
+        "78",
+        "36"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/predictions"
+      },
+      {
+       "name": "Noufal",
+       "up_digits": [
+        "6",
+        "7",
+        "1"
+       ],
+       "up_sets": [
+        "786",
+        "714",
+        "218",
+        "025",
+        "035",
+        "671",
+        "217",
+        "892",
+        "964",
+        "829"
+       ],
+       "down_digits": [
+        "2",
+        "1"
+       ],
+       "down_pairs": [
+        "17",
+        "78",
+        "14"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/predictions"
+      },
+      {
+       "name": "Shafiqul",
+       "up_digits": [
+        "6",
+        "7",
+        "2"
+       ],
+       "up_sets": [
+        "672",
+        "782",
+        "723",
+        "873",
+        "274",
+        "724",
+        "825",
+        "729",
+        "284",
+        "761"
+       ],
+       "down_digits": [
+        "0",
+        "5"
+       ],
+       "down_pairs": [
+        "25",
+        "05",
+        "22"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/predictions"
+      }
+     ]
+    },
+    {
+     "url": "https://www.thailotterysure.com/",
+     "name": "THAI LOTTERY FREE TIP THAI LOTTERY SURE 3UP NUMBER THAILAND LOTTERY 2026 – Thai ",
+     "ok": true,
+     "voices": [
+      {
+       "name": "Touch",
+       "up_digits": [
+        "2",
+        "3",
+        "6"
+       ],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://www.thailotterysure.com/"
+      }
+     ]
+    },
+    {
+     "url": "https://thailandlotteryksa.com/",
+     "name": "🔴 LIVE: Thai Lottery Result Today (01 December 2026) | Fast Updates",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://www.sanook.com/news/tag/เลขเด็ด/",
+     "name": "ข่าวเลขเด็ด วันนี้ล่าสุด อัปเดตข่าวเลขเด็ด ล่าสุด",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://thethaiger.com/th/check-lottery/lucky-number/",
+     "name": "เลขเด็ดงวดนี้ รวมเลขดัง เลขมงคลทุกสำนัก อัปเดตทุกงวด | Thaiger",
+     "ok": true,
+     "voices": [
+      {
+       "name": "คำชะโนด",
+       "up_digits": [],
+       "up_sets": [
+        "164",
+        "194"
+       ],
+       "down_digits": [],
+       "down_pairs": [
+        "47",
+        "30",
+        "19",
+        "13",
+        "05",
+        "73"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thethaiger.com/th/check-lottery/lucky-number/"
+      },
+      {
+       "name": "ม้าสีหมอก",
+       "up_digits": [
+        "3",
+        "0"
+       ],
+       "up_sets": [],
+       "down_digits": [
+        "2",
+        "6"
+       ],
+       "down_pairs": [
+        "31",
+        "34",
+        "01",
+        "04",
+        "20",
+        "23",
+        "60",
+        "63"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thethaiger.com/th/check-lottery/lucky-number/"
+      },
+      {
+       "name": "เสือตกถัง",
+       "up_digits": [
+        "7",
+        "4"
+       ],
+       "up_sets": [
+        "479",
+        "475",
+        "473",
+        "470",
+        "178",
+        "874",
+        "674",
+        "274"
+       ],
+       "down_digits": [],
+       "down_pairs": [
+        "79",
+        "75",
+        "73",
+        "70",
+        "71",
+        "78"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thethaiger.com/th/check-lottery/lucky-number/"
+      }
+     ]
+    },
+    {
+     "url": "https://www.lottoup.org/เลขเด็ด/",
+     "name": "เลขเด็ด หวยเด็ด อาจารย์ดังไทยรัฐงวดนี้ ทำนายฝัน แม่นๆ เข้าทุกงวด",
+     "ok": true,
+     "voices": [
+      {
+       "name": "เซียนเจ้ามือ",
+       "up_digits": [
+        "2"
+       ],
+       "up_sets": [
+        "127"
+       ],
+       "down_digits": [
+        "9"
+       ],
+       "down_pairs": [
+        "24",
+        "27",
+        "93",
+        "96"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://www.lottoup.org/เลขเด็ด/"
+      },
+      {
+       "name": "มาตามสัญญา",
+       "up_digits": [],
+       "up_sets": [
+        "036",
+        "956",
+        "186"
+       ],
+       "down_digits": [],
+       "down_pairs": [
+        "36",
+        "56",
+        "86",
+        "23",
+        "43",
+        "73"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://www.lottoup.org/เลขเด็ด/"
+      },
+      {
+       "name": "ม้าเหล็ก",
+       "up_digits": [
+        "6"
+       ],
+       "up_sets": [
+        "061",
+        "568"
+       ],
+       "down_digits": [],
+       "down_pairs": [
+        "61",
+        "64",
+        "68"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://www.lottoup.org/เลขเด็ด/"
+      }
+     ]
+    },
+    {
+     "url": "https://www.luangporpakdang.net/",
+     "name": "เลขเด็ด หวยเด็ดงวดนี้ หวยไทยรัฐ แม่จำเนียร 16/11/69",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://myhora.com/lottery/lucky-number.aspx",
+     "name": "เลขเด็ด 1/12/69 หวยเด็ด 1 ธันวาคม 2569 งวดนี้ - myhora.com",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://www.maneedee.com/lekded/",
+     "name": "เลขเด็ดงวดนี้ 1 ธันวาคม 2569 (1 ธ.ค. 69 · 1/12/69) จากความฝันยอดฮิต สุ่มเลขเด็ด ",
+     "ok": true,
+     "voices": [
+      {
+       "name": "maneedee",
+       "up_digits": [],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [
+        "59",
+        "08",
+        "80",
+        "29"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://www.maneedee.com/lekded/"
+      },
+      {
+       "name": "maneedee",
+       "up_digits": [
+        "9"
+       ],
+       "up_sets": [
+        "269",
+        "692",
+        "595",
+        "955"
+       ],
+       "down_digits": [],
+       "down_pairs": [
+        "59",
+        "08",
+        "80",
+        "29",
+        "92",
+        "69"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://www.maneedee.com/lekded/"
+      }
+     ]
+    },
+    {
+     "url": "https://www.thailotteryup.com/",
+     "name": "Thai Lottery 3UP Number Win Tips Free Thailand Lottery 2026 Thai Lotto Free Win ",
+     "ok": true,
+     "voices": [
+      {
+       "name": "Single Lotto",
+       "up_digits": [
+        "8"
+       ],
+       "up_sets": [],
+       "down_digits": [
+        "3",
+        "5",
+        "7",
+        "9"
+       ],
+       "down_pairs": [
+        "82",
+        "84",
+        "85"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://www.thailotteryup.com/"
+      },
+      {
+       "name": "Thai Lottery Up",
+       "up_digits": [
+        "6",
+        "7"
+       ],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://www.thailotteryup.com/"
+      },
+      {
+       "name": "Thai Lottery Single",
+       "up_digits": [
+        "8"
+       ],
+       "up_sets": [
+        "224"
+       ],
+       "down_digits": [],
+       "down_pairs": [
+        "82",
+        "84",
+        "85"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://www.thailotteryup.com/"
+      }
+     ]
+    },
+    {
+     "url": "https://thairesults.com/champions",
+     "name": "Thai Lotto Champions 2026 | Top Predictors Leaderboard & Verified Points",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://thairesults.com/4pc-chart-papers",
+     "name": "Thai Lottery 4PC Chart Paper 01 December 2026 | VIP Cut Piece & Formulas | ThaiR",
+     "ok": true,
+     "voices": [
+      {
+       "name": "Sangthipwet",
+       "up_digits": [
+        "5",
+        "1"
+       ],
+       "up_sets": [
+        "651",
+        "365",
+        "857"
+       ],
+       "down_digits": [],
+       "down_pairs": [
+        "53",
+        "54",
+        "21"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/4pc-chart-papers"
+      },
+      {
+       "name": "Kinyaworayale",
+       "up_digits": [
+        "3",
+        "7"
+       ],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [
+        "02",
+        "03",
+        "07",
+        "30",
+        "32",
+        "37",
+        "40",
+        "43",
+        "47",
+        "70"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/4pc-chart-papers"
+      },
+      {
+       "name": "Jongprasongthi",
+       "up_digits": [
+        "3",
+        "7"
+       ],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [
+        "02",
+        "03",
+        "13",
+        "20",
+        "30",
+        "31",
+        "34",
+        "37",
+        "38",
+        "43"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/4pc-chart-papers"
+      },
+      {
+       "name": "Korlaewrapit",
+       "up_digits": [
+        "3",
+        "0"
+       ],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [
+        "02",
+        "04",
+        "01",
+        "32",
+        "35",
+        "22",
+        "31",
+        "03",
+        "43"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/4pc-chart-papers"
+      },
+      {
+       "name": "O.Yomsamda",
+       "up_digits": [
+        "3"
+       ],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/4pc-chart-papers"
+      },
+      {
+       "name": "P.Original",
+       "up_digits": [
+        "8",
+        "5"
+       ],
+       "up_sets": [
+        "645",
+        "654",
+        "101",
+        "938",
+        "106",
+        "782"
+       ],
+       "down_digits": [],
+       "down_pairs": [],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/4pc-chart-papers"
+      },
+      {
+       "name": "B1",
+       "up_digits": [
+        "8",
+        "1"
+       ],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [
+        "04",
+        "05",
+        "14",
+        "15",
+        "24",
+        "25"
+       ],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/4pc-chart-papers"
+      }
+     ]
+    },
+    {
+     "url": "https://thairesults.com/first-chart-papers",
+     "name": "Thai Lottery First Chart Paper 01 December 2026 | Master Magazine Charts & Tips ",
+     "ok": true,
+     "voices": [
+      {
+       "name": "3 STAR",
+       "up_digits": [
+        "5",
+        "3",
+        "8",
+        "2",
+        "4"
+       ],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/first-chart-papers"
+      },
+      {
+       "name": "LOTTERY",
+       "up_digits": [
+        "8",
+        "4",
+        "5",
+        "2",
+        "7"
+       ],
+       "up_sets": [
+        "214",
+        "479",
+        "615",
+        "212",
+        "640",
+        "701",
+        "781",
+        "224",
+        "654"
+       ],
+       "down_digits": [],
+       "down_pairs": [],
+       "copy": false,
+       "day": "2026-11-22",
+       "src": "https://thairesults.com/first-chart-papers"
+      }
+     ]
+    },
+    {
+     "url": "https://thairesults.com/last-chart-papers",
+     "name": "Thai Lottery Last Chart Paper 01 December 2026 | Final VIP Tips & Calculation Ch",
+     "ok": true,
+     "voices": []
+    }
+   ],
+   "voices_total": 26,
+   "top": {
+    "up_digits": [
+     {
+      "n": "3",
+      "count": 8,
+      "sites": 5,
+      "days": 1,
+      "weight": 35,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 8
+      },
+      "rating": 100
+     },
+     {
+      "n": "7",
+      "count": 7,
+      "sites": 5,
+      "days": 1,
+      "weight": 32,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 7
+      },
+      "rating": 91
+     },
+     {
+      "n": "2",
+      "count": 6,
+      "sites": 4,
+      "days": 1,
+      "weight": 27,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 6
+      },
+      "rating": 77
+     },
+     {
+      "n": "8",
+      "count": 6,
+      "sites": 3,
+      "days": 1,
+      "weight": 25,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 6
+      },
+      "rating": 71
+     },
+     {
+      "n": "6",
+      "count": 5,
+      "sites": 4,
+      "days": 1,
+      "weight": 24,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 5
+      },
+      "rating": 69
+     }
+    ],
+    "up_sets": [
+     {
+      "n": "224",
+      "count": 2,
+      "sites": 2,
+      "days": 1,
+      "weight": 11,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 2
+      },
+      "rating": 100
+     },
+     {
+      "n": "274",
+      "count": 2,
+      "sites": 2,
+      "days": 1,
+      "weight": 11,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 2
+      },
+      "rating": 100
+     },
+     {
+      "n": "479",
+      "count": 2,
+      "sites": 2,
+      "days": 1,
+      "weight": 11,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 2
+      },
+      "rating": 100
+     },
+     {
+      "n": "615",
+      "count": 2,
+      "sites": 2,
+      "days": 1,
+      "weight": 11,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 2
+      },
+      "rating": 100
+     },
+     {
+      "n": "651",
+      "count": 2,
+      "sites": 2,
+      "days": 1,
+      "weight": 11,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 2
+      },
+      "rating": 100
+     }
+    ],
+    "down_digits": [
+     {
+      "n": "2",
+      "count": 4,
+      "sites": 2,
+      "days": 1,
+      "weight": 17,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 4
+      },
+      "rating": 100
+     },
+     {
+      "n": "5",
+      "count": 3,
+      "sites": 2,
+      "days": 1,
+      "weight": 14,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 3
+      },
+      "rating": 82
+     },
+     {
+      "n": "1",
+      "count": 3,
+      "sites": 1,
+      "days": 1,
+      "weight": 12,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 3
+      },
+      "rating": 71
+     },
+     {
+      "n": "9",
+      "count": 2,
+      "sites": 2,
+      "days": 1,
+      "weight": 11,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 2
+      },
+      "rating": 65
+     },
+     {
+      "n": "0",
+      "count": 2,
+      "sites": 1,
+      "days": 1,
+      "weight": 9,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 2
+      },
+      "rating": 53
+     }
+    ],
+    "down_pairs": [
+     {
+      "n": "43",
+      "count": 4,
+      "sites": 2,
+      "days": 1,
+      "weight": 17,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 4
+      },
+      "rating": 100
+     },
+     {
+      "n": "05",
+      "count": 3,
+      "sites": 3,
+      "days": 1,
+      "weight": 16,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 3
+      },
+      "rating": 94
+     },
+     {
+      "n": "04",
+      "count": 3,
+      "sites": 2,
+      "days": 1,
+      "weight": 14,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 3
+      },
+      "rating": 82
+     },
+     {
+      "n": "15",
+      "count": 3,
+      "sites": 2,
+      "days": 1,
+      "weight": 14,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 3
+      },
+      "rating": 82
+     },
+     {
+      "n": "30",
+      "count": 3,
+      "sites": 2,
+      "days": 1,
+      "weight": 14,
+      "first_seen": "2026-11-22",
+      "new": false,
+      "by_day": {
+       "2026-11-22": 3
+      },
+      "rating": 82
+     }
+    ]
+   }
   }
  ],
  "sources": [
@@ -3186,6 +4199,51 @@
      "copy": false,
      "day": "2026-11-21",
      "src": "https://thethaiger.com/th/check-lottery/lucky-number/"
+    },
+    {
+     "name": "คำชะโนด",
+     "up_digits": [],
+     "up_sets": [
+      "164",
+      "194"
+     ],
+     "down_digits": [],
+     "down_pairs": [
+      "47",
+      "30",
+      "19",
+      "13",
+      "05",
+      "73"
+     ],
+     "copy": false,
+     "day": "2026-11-22",
+     "src": "https://thethaiger.com/th/check-lottery/lucky-number/"
+    },
+    {
+     "name": "ม้าสีหมอก",
+     "up_digits": [
+      "3",
+      "0"
+     ],
+     "up_sets": [],
+     "down_digits": [
+      "2",
+      "6"
+     ],
+     "down_pairs": [
+      "31",
+      "34",
+      "01",
+      "04",
+      "20",
+      "23",
+      "60",
+      "63"
+     ],
+     "copy": false,
+     "day": "2026-11-22",
+     "src": "https://thethaiger.com/th/check-lottery/lucky-number/"
     }
    ]
   },
@@ -3291,6 +4349,67 @@
      ],
      "copy": false,
      "day": "2026-11-21",
+     "src": "https://www.lottoup.org/เลขเด็ด/"
+    },
+    {
+     "name": "เซียนเจ้ามือ",
+     "up_digits": [
+      "2"
+     ],
+     "up_sets": [
+      "127"
+     ],
+     "down_digits": [
+      "9"
+     ],
+     "down_pairs": [
+      "24",
+      "27",
+      "93",
+      "96"
+     ],
+     "copy": false,
+     "day": "2026-11-22",
+     "src": "https://www.lottoup.org/เลขเด็ด/"
+    },
+    {
+     "name": "มาตามสัญญา",
+     "up_digits": [],
+     "up_sets": [
+      "036",
+      "956",
+      "186"
+     ],
+     "down_digits": [],
+     "down_pairs": [
+      "36",
+      "56",
+      "86",
+      "23",
+      "43",
+      "73"
+     ],
+     "copy": false,
+     "day": "2026-11-22",
+     "src": "https://www.lottoup.org/เลขเด็ด/"
+    },
+    {
+     "name": "ม้าเหล็ก",
+     "up_digits": [
+      "6"
+     ],
+     "up_sets": [
+      "061",
+      "568"
+     ],
+     "down_digits": [],
+     "down_pairs": [
+      "61",
+      "64",
+      "68"
+     ],
+     "copy": false,
+     "day": "2026-11-22",
      "src": "https://www.lottoup.org/เลขเด็ด/"
     }
    ]
@@ -3434,6 +4553,19 @@
      ],
      "copy": false,
      "day": "2026-11-20",
+     "src": "https://www.thailotteryup.com/"
+    },
+    {
+     "name": "Thai Lottery Up",
+     "up_digits": [
+      "6",
+      "7"
+     ],
+     "up_sets": [],
+     "down_digits": [],
+     "down_pairs": [],
+     "copy": false,
+     "day": "2026-11-22",
      "src": "https://www.thailotteryup.com/"
     }
    ]
@@ -3764,6 +4896,49 @@
      "copy": true,
      "day": "2026-11-21",
      "src": "https://thairesults.com/4pc-chart-papers"
+    },
+    {
+     "name": "Korlaewrapit",
+     "up_digits": [
+      "3",
+      "0"
+     ],
+     "up_sets": [],
+     "down_digits": [],
+     "down_pairs": [
+      "02",
+      "04",
+      "01",
+      "32",
+      "35",
+      "22",
+      "31",
+      "03",
+      "43"
+     ],
+     "copy": false,
+     "day": "2026-11-22",
+     "src": "https://thairesults.com/4pc-chart-papers"
+    },
+    {
+     "name": "B1",
+     "up_digits": [
+      "8",
+      "1"
+     ],
+     "up_sets": [],
+     "down_digits": [],
+     "down_pairs": [
+      "04",
+      "05",
+      "14",
+      "15",
+      "24",
+      "25"
+     ],
+     "copy": false,
+     "day": "2026-11-22",
+     "src": "https://thairesults.com/4pc-chart-papers"
     }
    ]
   },
@@ -3911,6 +5086,48 @@
      "down_pairs": [],
      "copy": false,
      "day": "2026-11-20",
+     "src": "https://thairesults.com/first-chart-papers"
+    },
+    {
+     "name": "3 STAR",
+     "up_digits": [
+      "5",
+      "3",
+      "8",
+      "2",
+      "4"
+     ],
+     "up_sets": [],
+     "down_digits": [],
+     "down_pairs": [],
+     "copy": false,
+     "day": "2026-11-22",
+     "src": "https://thairesults.com/first-chart-papers"
+    },
+    {
+     "name": "LOTTERY",
+     "up_digits": [
+      "8",
+      "4",
+      "5",
+      "2",
+      "7"
+     ],
+     "up_sets": [
+      "214",
+      "479",
+      "615",
+      "212",
+      "640",
+      "701",
+      "781",
+      "224",
+      "654"
+     ],
+     "down_digits": [],
+     "down_pairs": [],
+     "copy": false,
+     "day": "2026-11-22",
      "src": "https://thairesults.com/first-chart-papers"
     }
    ]
