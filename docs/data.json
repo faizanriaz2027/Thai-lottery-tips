@@ -2,7 +2,7 @@
  "draw_date": "2026-12-16",
  "status": "ready",
  "collect_from": "2026-11-16",
- "updated_at": "2026-12-16T04:30+07:00",
+ "updated_at": "2026-12-16T20:22+07:00",
  "days_collected": [
   "2026-12-02",
   "2026-12-03",
@@ -18,8 +18,8 @@
   "2026-12-15",
   "2026-12-16"
  ],
- "voices_total": 100,
- "voices_counted": 100,
+ "voices_total": 101,
+ "voices_counted": 101,
  "weights": {
   "tipster": 3,
   "site": 2,
@@ -30,10 +30,10 @@
   "up_digits": [
    {
     "n": "5",
-    "count": 23,
-    "sites": 7,
+    "count": 22,
+    "sites": 6,
     "days": 12,
-    "weight": 88,
+    "weight": 83,
     "first_seen": "2026-12-02",
     "new": false,
     "by_day": {
@@ -49,7 +49,7 @@
      "2026-12-12": 11,
      "2026-12-13": 4,
      "2026-12-15": 3,
-     "2026-12-16": 4
+     "2026-12-16": 3
     },
     "rating": 100,
     "past": {
@@ -81,7 +81,7 @@
      "2026-12-15": 3,
      "2026-12-16": 3
     },
-    "rating": 73,
+    "rating": 77,
     "past": {
      "times": 65,
      "last": "2026-10-01",
@@ -111,7 +111,7 @@
      "2026-12-15": 1,
      "2026-12-16": 1
     },
-    "rating": 72,
+    "rating": 76,
     "past": {
      "times": 86,
      "last": "2026-11-16",
@@ -141,7 +141,7 @@
      "2026-12-15": 0,
      "2026-12-16": 0
     },
-    "rating": 60,
+    "rating": 64,
     "past": {
      "times": 70,
      "last": "2026-08-01",
@@ -171,7 +171,7 @@
      "2026-12-15": 3,
      "2026-12-16": 3
     },
-    "rating": 56,
+    "rating": 59,
     "past": {
      "times": 70,
      "last": "2026-09-01",
@@ -199,9 +199,9 @@
      "2026-12-12": 9,
      "2026-12-13": 3,
      "2026-12-15": 1,
-     "2026-12-16": 1
+     "2026-12-16": 2
     },
-    "rating": 51,
+    "rating": 54,
     "past": {
      "times": 67,
      "last": "2026-11-16",
@@ -231,7 +231,7 @@
      "2026-12-15": 3,
      "2026-12-16": 3
     },
-    "rating": 51,
+    "rating": 54,
     "past": {
      "times": 65,
      "last": "2026-06-16",
@@ -261,7 +261,7 @@
      "2026-12-15": 1,
      "2026-12-16": 1
     },
-    "rating": 49,
+    "rating": 52,
     "past": {
      "times": 77,
      "last": "2026-12-01",
@@ -272,7 +272,7 @@
     "n": "3",
     "count": 8,
     "sites": 3,
-    "days": 9,
+    "days": 10,
     "weight": 35,
     "first_seen": "2026-12-04",
     "new": false,
@@ -289,9 +289,9 @@
      "2026-12-12": 6,
      "2026-12-13": 3,
      "2026-12-15": 0,
-     "2026-12-16": 0
+     "2026-12-16": 1
     },
-    "rating": 40,
+    "rating": 42,
     "past": {
      "times": 75,
      "last": "2026-12-01",
@@ -321,7 +321,7 @@
      "2026-12-15": 1,
      "2026-12-16": 1
     },
-    "rating": 27,
+    "rating": 29,
     "past": {
      "times": 74,
      "last": "2026-10-01",
@@ -489,7 +489,7 @@
     "n": "375",
     "count": 3,
     "sites": 2,
-    "days": 9,
+    "days": 10,
     "weight": 18,
     "first_seen": "2026-12-04",
     "new": false,
@@ -506,7 +506,7 @@
      "2026-12-12": 2,
      "2026-12-13": 2,
      "2026-12-15": 0,
-     "2026-12-16": 0
+     "2026-12-16": 1
     },
     "rating": 46,
     "past": {
@@ -6716,7 +6716,7 @@
   },
   {
    "date": "2026-12-16",
-   "updated_at": "2026-12-16T04:30+07:00",
+   "updated_at": "2026-12-16T20:22+07:00",
    "sources": [
     {
      "url": "https://thairesults.com/predictions",
@@ -6732,12 +6732,26 @@
       {
        "name": "Touch",
        "up_digits": [
-        "5",
         "7",
         "8"
        ],
        "up_sets": [
         "781"
+       ],
+       "down_digits": [],
+       "down_pairs": [],
+       "copy": false,
+       "day": "2026-12-16",
+       "src": "https://www.thailotterysure.com/"
+      },
+      {
+       "name": "Touch",
+       "up_digits": [
+        "4",
+        "3"
+       ],
+       "up_sets": [
+        "375"
        ],
        "down_digits": [],
        "down_pairs": [],
@@ -6884,22 +6898,9 @@
      "voices": []
     }
    ],
-   "voices_total": 4,
+   "voices_total": 5,
    "top": {
     "up_digits": [
-     {
-      "n": "5",
-      "count": 4,
-      "sites": 3,
-      "days": 1,
-      "weight": 19,
-      "first_seen": "2026-12-16",
-      "new": false,
-      "by_day": {
-       "2026-12-16": 4
-      },
-      "rating": 100
-     },
      {
       "n": "1",
       "count": 3,
@@ -6911,7 +6912,7 @@
       "by_day": {
        "2026-12-16": 3
       },
-      "rating": 74
+      "rating": 100
      },
      {
       "n": "2",
@@ -6924,7 +6925,20 @@
       "by_day": {
        "2026-12-16": 3
       },
-      "rating": 74
+      "rating": 100
+     },
+     {
+      "n": "5",
+      "count": 3,
+      "sites": 2,
+      "days": 1,
+      "weight": 14,
+      "first_seen": "2026-12-16",
+      "new": false,
+      "by_day": {
+       "2026-12-16": 3
+      },
+      "rating": 100
      },
      {
       "n": "8",
@@ -6937,20 +6951,20 @@
       "by_day": {
        "2026-12-16": 3
       },
-      "rating": 74
+      "rating": 100
      },
      {
-      "n": "0",
-      "count": 1,
-      "sites": 1,
+      "n": "4",
+      "count": 2,
+      "sites": 2,
       "days": 1,
-      "weight": 6,
+      "weight": 11,
       "first_seen": "2026-12-16",
       "new": false,
       "by_day": {
-       "2026-12-16": 1
+       "2026-12-16": 2
       },
-      "rating": 32
+      "rating": 79
      }
     ],
     "up_sets": [
@@ -7007,7 +7021,7 @@
       "rating": 100
      },
      {
-      "n": "514",
+      "n": "375",
       "count": 1,
       "sites": 1,
       "days": 1,
@@ -7193,22 +7207,6 @@
      "down_pairs": [],
      "copy": false,
      "day": "2026-12-13",
-     "src": "https://www.thailotterysure.com/"
-    },
-    {
-     "name": "Touch",
-     "up_digits": [
-      "5",
-      "7",
-      "8"
-     ],
-     "up_sets": [
-      "781"
-     ],
-     "down_digits": [],
-     "down_pairs": [],
-     "copy": false,
-     "day": "2026-12-16",
      "src": "https://www.thailotterysure.com/"
     }
    ]
