@@ -1,0 +1,209 @@
+{
+ "draw_date": "2027-01-01",
+ "status": "ready",
+ "collect_from": "2026-12-02",
+ "updated_at": "2026-12-17T15:17+07:00",
+ "days_collected": [],
+ "voices_total": 0,
+ "voices_counted": 0,
+ "weights": {
+  "tipster": 3,
+  "site": 2,
+  "day": 1,
+  "day_cap": 5
+ },
+ "top": {
+  "up_digits": [],
+  "up_sets": [],
+  "down_digits": [],
+  "down_pairs": []
+ },
+ "days": [],
+ "sources": [],
+ "history_tips": {
+  "draws": 266,
+  "from": "2015-09-01",
+  "to": "2026-12-01",
+  "window": 30,
+  "up_digits": [
+   {
+    "n": "0",
+    "recent": 6,
+    "all": 74,
+    "gap": 2
+   },
+   {
+    "n": "1",
+    "recent": 8,
+    "all": 65,
+    "gap": 2
+   },
+   {
+    "n": "2",
+    "recent": 6,
+    "all": 70,
+    "gap": 4
+   },
+   {
+    "n": "3",
+    "recent": 4,
+    "all": 75,
+    "gap": 0
+   },
+   {
+    "n": "4",
+    "recent": 9,
+    "all": 67,
+    "gap": 1
+   },
+   {
+    "n": "5",
+    "recent": 11,
+    "all": 77,
+    "gap": 0
+   },
+   {
+    "n": "6",
+    "recent": 12,
+    "all": 86,
+    "gap": 1
+   },
+   {
+    "n": "7",
+    "recent": 9,
+    "all": 77,
+    "gap": 0
+   },
+   {
+    "n": "8",
+    "recent": 7,
+    "all": 65,
+    "gap": 9
+   },
+   {
+    "n": "9",
+    "recent": 9,
+    "all": 70,
+    "gap": 6
+   }
+  ],
+  "down_digits": [
+   {
+    "n": "0",
+    "recent": 7,
+    "all": 53,
+    "gap": 1
+   },
+   {
+    "n": "1",
+    "recent": 4,
+    "all": 41,
+    "gap": 7
+   },
+   {
+    "n": "2",
+    "recent": 4,
+    "all": 50,
+    "gap": 8
+   },
+   {
+    "n": "3",
+    "recent": 6,
+    "all": 48,
+    "gap": 0
+   },
+   {
+    "n": "4",
+    "recent": 7,
+    "all": 41,
+    "gap": 3
+   },
+   {
+    "n": "5",
+    "recent": 4,
+    "all": 56,
+    "gap": 5
+   },
+   {
+    "n": "6",
+    "recent": 9,
+    "all": 57,
+    "gap": 1
+   },
+   {
+    "n": "7",
+    "recent": 8,
+    "all": 49,
+    "gap": 2
+   },
+   {
+    "n": "8",
+    "recent": 6,
+    "all": 60,
+    "gap": 0
+   },
+   {
+    "n": "9",
+    "recent": 2,
+    "all": 56,
+    "gap": 6
+   }
+  ],
+  "hot_up_digits": [
+   "6",
+   "5",
+   "4"
+  ],
+  "hot_down_digits": [
+   "6",
+   "7",
+   "0"
+  ],
+  "top_down_pairs": [
+   {
+    "n": "06",
+    "times": 8,
+    "last": "2026-11-16"
+   },
+   {
+    "n": "98",
+    "times": 7,
+    "last": "2020-09-01"
+   },
+   {
+    "n": "14",
+    "times": 6,
+    "last": "2023-11-16"
+   },
+   {
+    "n": "46",
+    "times": 6,
+    "last": "2024-08-01"
+   },
+   {
+    "n": "79",
+    "times": 6,
+    "last": "2024-04-16"
+   },
+   {
+    "n": "83",
+    "times": 6,
+    "last": "2026-12-01"
+   }
+  ],
+  "test": {
+   "hot_up_digits": {
+    "hit": 26.6,
+    "chance": 27.1
+   },
+   "hot_down_digits": {
+    "hit": 18.9,
+    "chance": 19.0
+   },
+   "top_down_pairs": {
+    "hit": 1.0,
+    "chance": 1.0
+   }
+  }
+ }
+}
