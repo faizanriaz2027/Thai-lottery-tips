@@ -2,13 +2,14 @@
  "draw_date": "2027-01-01",
  "status": "ready",
  "collect_from": "2026-12-02",
- "updated_at": "2026-12-26T15:29+07:00",
+ "updated_at": "2026-12-27T15:35+07:00",
  "days_collected": [
   "2026-12-18",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-27"
  ],
- "voices_total": 17,
- "voices_counted": 17,
+ "voices_total": 18,
+ "voices_counted": 18,
  "weights": {
   "tipster": 3,
   "site": 2,
@@ -27,7 +28,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 3,
-     "2026-12-25": 2
+     "2026-12-25": 2,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -46,12 +48,73 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 3
+     "2026-12-25": 3,
+     "2026-12-27": 0
     },
     "rating": 87,
     "past": {
      "times": 65,
      "last": "2026-06-16",
+     "of": 266
+    }
+   },
+   {
+    "n": "2",
+    "count": 3,
+    "sites": 3,
+    "days": 3,
+    "weight": 18,
+    "first_seen": "2026-12-18",
+    "new": false,
+    "by_day": {
+     "2026-12-18": 1,
+     "2026-12-25": 1,
+     "2026-12-27": 1
+    },
+    "rating": 78,
+    "past": {
+     "times": 70,
+     "last": "2026-09-01",
+     "of": 266
+    }
+   },
+   {
+    "n": "9",
+    "count": 3,
+    "sites": 3,
+    "days": 3,
+    "weight": 18,
+    "first_seen": "2026-12-18",
+    "new": false,
+    "by_day": {
+     "2026-12-18": 1,
+     "2026-12-25": 1,
+     "2026-12-27": 1
+    },
+    "rating": 78,
+    "past": {
+     "times": 70,
+     "last": "2026-08-01",
+     "of": 266
+    }
+   },
+   {
+    "n": "5",
+    "count": 3,
+    "sites": 3,
+    "days": 2,
+    "weight": 17,
+    "first_seen": "2026-12-25",
+    "new": false,
+    "by_day": {
+     "2026-12-18": 0,
+     "2026-12-25": 2,
+     "2026-12-27": 1
+    },
+    "rating": 74,
+    "past": {
+     "times": 77,
+     "last": "2026-12-01",
      "of": 266
     }
    },
@@ -65,7 +128,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 4,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 65,
     "past": {
@@ -84,7 +148,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 2,
-     "2026-12-25": 1
+     "2026-12-25": 1,
+     "2026-12-27": 0
     },
     "rating": 65,
     "past": {
@@ -94,7 +159,7 @@
     }
    },
    {
-    "n": "2",
+    "n": "1",
     "count": 2,
     "sites": 2,
     "days": 2,
@@ -103,50 +168,13 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 1
+     "2026-12-25": 0,
+     "2026-12-27": 1
     },
     "rating": 52,
     "past": {
-     "times": 70,
-     "last": "2026-09-01",
-     "of": 266
-    }
-   },
-   {
-    "n": "9",
-    "count": 2,
-    "sites": 2,
-    "days": 2,
-    "weight": 12,
-    "first_seen": "2026-12-18",
-    "new": false,
-    "by_day": {
-     "2026-12-18": 1,
-     "2026-12-25": 1
-    },
-    "rating": 52,
-    "past": {
-     "times": 70,
-     "last": "2026-08-01",
-     "of": 266
-    }
-   },
-   {
-    "n": "5",
-    "count": 2,
-    "sites": 2,
-    "days": 1,
-    "weight": 11,
-    "first_seen": "2026-12-25",
-    "new": true,
-    "by_day": {
-     "2026-12-18": 0,
-     "2026-12-25": 2
-    },
-    "rating": 48,
-    "past": {
-     "times": 77,
-     "last": "2026-12-01",
+     "times": 65,
+     "last": "2026-10-01",
      "of": 266
     }
    },
@@ -157,34 +185,16 @@
     "days": 1,
     "weight": 9,
     "first_seen": "2026-12-25",
-    "new": true,
+    "new": false,
     "by_day": {
      "2026-12-18": 0,
-     "2026-12-25": 2
+     "2026-12-25": 2,
+     "2026-12-27": 0
     },
     "rating": 39,
     "past": {
      "times": 77,
      "last": "2026-12-01",
-     "of": 266
-    }
-   },
-   {
-    "n": "1",
-    "count": 1,
-    "sites": 1,
-    "days": 1,
-    "weight": 6,
-    "first_seen": "2026-12-18",
-    "new": false,
-    "by_day": {
-     "2026-12-18": 1,
-     "2026-12-25": 0
-    },
-    "rating": 26,
-    "past": {
-     "times": 65,
-     "last": "2026-10-01",
      "of": 266
     }
    }
@@ -200,7 +210,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -220,7 +231,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -240,7 +252,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -260,7 +273,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -280,7 +294,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -300,7 +315,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -320,7 +336,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -340,7 +357,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -360,7 +378,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -380,7 +399,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -399,10 +419,11 @@
     "days": 1,
     "weight": 6,
     "first_seen": "2026-12-25",
-    "new": true,
+    "new": false,
     "by_day": {
      "2026-12-18": 0,
-     "2026-12-25": 1
+     "2026-12-25": 1,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -418,10 +439,11 @@
     "days": 1,
     "weight": 6,
     "first_seen": "2026-12-25",
-    "new": true,
+    "new": false,
     "by_day": {
      "2026-12-18": 0,
-     "2026-12-25": 1
+     "2026-12-25": 1,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -437,10 +459,11 @@
     "days": 1,
     "weight": 6,
     "first_seen": "2026-12-25",
-    "new": true,
+    "new": false,
     "by_day": {
      "2026-12-18": 0,
-     "2026-12-25": 1
+     "2026-12-25": 1,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -456,10 +479,11 @@
     "days": 1,
     "weight": 6,
     "first_seen": "2026-12-25",
-    "new": true,
+    "new": false,
     "by_day": {
      "2026-12-18": 0,
-     "2026-12-25": 1
+     "2026-12-25": 1,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -480,7 +504,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 1
+     "2026-12-25": 1,
+     "2026-12-27": 0
     },
     "rating": 100,
     "past": {
@@ -499,12 +524,33 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 50,
     "past": {
      "times": 0,
      "last": "",
+     "of": 266
+    }
+   },
+   {
+    "n": "10",
+    "count": 1,
+    "sites": 1,
+    "days": 1,
+    "weight": 6,
+    "first_seen": "2026-12-27",
+    "new": true,
+    "by_day": {
+     "2026-12-18": 0,
+     "2026-12-25": 0,
+     "2026-12-27": 1
+    },
+    "rating": 50,
+    "past": {
+     "times": 2,
+     "last": "2022-04-01",
      "of": 266
     }
    },
@@ -515,15 +561,56 @@
     "days": 1,
     "weight": 6,
     "first_seen": "2026-12-25",
-    "new": true,
+    "new": false,
     "by_day": {
      "2026-12-18": 0,
-     "2026-12-25": 1
+     "2026-12-25": 1,
+     "2026-12-27": 0
     },
     "rating": 50,
     "past": {
      "times": 3,
      "last": "2025-01-17",
+     "of": 266
+    }
+   },
+   {
+    "n": "25",
+    "count": 1,
+    "sites": 1,
+    "days": 1,
+    "weight": 6,
+    "first_seen": "2026-12-27",
+    "new": true,
+    "by_day": {
+     "2026-12-18": 0,
+     "2026-12-25": 0,
+     "2026-12-27": 1
+    },
+    "rating": 50,
+    "past": {
+     "times": 2,
+     "last": "2019-05-02",
+     "of": 266
+    }
+   },
+   {
+    "n": "29",
+    "count": 1,
+    "sites": 1,
+    "days": 1,
+    "weight": 6,
+    "first_seen": "2026-12-27",
+    "new": true,
+    "by_day": {
+     "2026-12-18": 0,
+     "2026-12-25": 0,
+     "2026-12-27": 1
+    },
+    "rating": 50,
+    "past": {
+     "times": 3,
+     "last": "2021-07-01",
      "of": 266
     }
    },
@@ -537,7 +624,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 50,
     "past": {
@@ -556,7 +644,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 50,
     "past": {
@@ -575,7 +664,8 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 50,
     "past": {
@@ -594,69 +684,13 @@
     "new": false,
     "by_day": {
      "2026-12-18": 1,
-     "2026-12-25": 0
+     "2026-12-25": 0,
+     "2026-12-27": 0
     },
     "rating": 50,
     "past": {
      "times": 3,
      "last": "2024-11-16",
-     "of": 266
-    }
-   },
-   {
-    "n": "41",
-    "count": 1,
-    "sites": 1,
-    "days": 1,
-    "weight": 6,
-    "first_seen": "2026-12-18",
-    "new": false,
-    "by_day": {
-     "2026-12-18": 1,
-     "2026-12-25": 0
-    },
-    "rating": 50,
-    "past": {
-     "times": 0,
-     "last": "",
-     "of": 266
-    }
-   },
-   {
-    "n": "43",
-    "count": 1,
-    "sites": 1,
-    "days": 1,
-    "weight": 6,
-    "first_seen": "2026-12-18",
-    "new": false,
-    "by_day": {
-     "2026-12-18": 1,
-     "2026-12-25": 0
-    },
-    "rating": 50,
-    "past": {
-     "times": 2,
-     "last": "2026-05-02",
-     "of": 266
-    }
-   },
-   {
-    "n": "44",
-    "count": 1,
-    "sites": 1,
-    "days": 1,
-    "weight": 6,
-    "first_seen": "2026-12-18",
-    "new": false,
-    "by_day": {
-     "2026-12-18": 1,
-     "2026-12-25": 0
-    },
-    "rating": 50,
-    "past": {
-     "times": 2,
-     "last": "2023-10-16",
      "of": 266
     }
    }
@@ -1525,6 +1559,244 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-27",
+   "updated_at": "2026-12-27T15:35+07:00",
+   "sources": [
+    {
+     "url": "https://thairesults.com/predictions",
+     "name": "Thai Lotto Predictions 02 January 2027 | 3UP & 2D VIP Tips",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://www.thailotterysure.com/",
+     "name": "THAI LOTTERY FREE TIP THAI LOTTERY SURE 3UP NUMBER THAILAND LOTTERY 2026 – Thai ",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://thailandlotteryksa.com/",
+     "name": "🔴 LIVE: Thai Lottery Result Today (16 December 2026) | Fast Updates",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://www.sanook.com/news/tag/เลขเด็ด/",
+     "name": "ข่าวเลขเด็ด วันนี้ล่าสุด อัปเดตข่าวเลขเด็ด ล่าสุด",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://thethaiger.com/th/check-lottery/lucky-number/",
+     "name": "เลขเด็ดงวดนี้ รวมเลขดัง เลขมงคลทุกสำนัก อัปเดตทุกงวด | Thaiger",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://www.lottoup.org/เลขเด็ด/",
+     "name": "เลขเด็ด หวยเด็ด อาจารย์ดังไทยรัฐงวดนี้ ทำนายฝัน แม่นๆ เข้าทุกงวด",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://www.luangporpakdang.net/",
+     "name": "www.luangporpakdang.net",
+     "ok": false,
+     "voices": []
+    },
+    {
+     "url": "https://myhora.com/lottery/lucky-number.aspx",
+     "name": "เลขเด็ด 2/1/70 หวยเด็ด 2 มกราคม 2570 งวดนี้ - myhora.com",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://www.maneedee.com/lekded/",
+     "name": "เลขเด็ดงวดนี้ 2 มกราคม 2570 (เลื่อนจาก 1 ม.ค. 70) 8 สูตร ฝัน จันทรคติ ปฏิทินจีน ",
+     "ok": true,
+     "voices": [
+      {
+       "name": "maneedee",
+       "up_digits": [
+        "2",
+        "1",
+        "5",
+        "9"
+       ],
+       "up_sets": [],
+       "down_digits": [],
+       "down_pairs": [
+        "25",
+        "10",
+        "59",
+        "29",
+        "92"
+       ],
+       "copy": false,
+       "day": "2026-12-27",
+       "src": "https://www.maneedee.com/lekded/"
+      }
+     ]
+    },
+    {
+     "url": "https://www.thailotteryup.com/",
+     "name": "Thai Lottery 3UP Number Win Tips Free Thailand Lottery 2026 Thai Lotto Free Win ",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://thairesults.com/champions",
+     "name": "Thai Lotto Champions 2027 | Top Predictors Leaderboard & Verified Points",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://thairesults.com/4pc-chart-papers",
+     "name": "Thai Lottery 4PC Chart Paper 02 January 2027 | VIP Cut Piece & Formulas | ThaiRe",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://thairesults.com/first-chart-papers",
+     "name": "Thai Lottery First Chart Paper 02 January 2027 | Master Magazine Charts & Tips |",
+     "ok": true,
+     "voices": []
+    },
+    {
+     "url": "https://thairesults.com/last-chart-papers",
+     "name": "Thai Lottery Last Chart Paper 02 January 2027 | Final VIP Tips & Calculation Cha",
+     "ok": true,
+     "voices": []
+    }
+   ],
+   "voices_total": 1,
+   "top": {
+    "up_digits": [
+     {
+      "n": "1",
+      "count": 1,
+      "sites": 1,
+      "days": 1,
+      "weight": 6,
+      "first_seen": "2026-12-27",
+      "new": false,
+      "by_day": {
+       "2026-12-27": 1
+      },
+      "rating": 100
+     },
+     {
+      "n": "2",
+      "count": 1,
+      "sites": 1,
+      "days": 1,
+      "weight": 6,
+      "first_seen": "2026-12-27",
+      "new": false,
+      "by_day": {
+       "2026-12-27": 1
+      },
+      "rating": 100
+     },
+     {
+      "n": "5",
+      "count": 1,
+      "sites": 1,
+      "days": 1,
+      "weight": 6,
+      "first_seen": "2026-12-27",
+      "new": false,
+      "by_day": {
+       "2026-12-27": 1
+      },
+      "rating": 100
+     },
+     {
+      "n": "9",
+      "count": 1,
+      "sites": 1,
+      "days": 1,
+      "weight": 6,
+      "first_seen": "2026-12-27",
+      "new": false,
+      "by_day": {
+       "2026-12-27": 1
+      },
+      "rating": 100
+     }
+    ],
+    "up_sets": [],
+    "down_digits": [],
+    "down_pairs": [
+     {
+      "n": "10",
+      "count": 1,
+      "sites": 1,
+      "days": 1,
+      "weight": 6,
+      "first_seen": "2026-12-27",
+      "new": false,
+      "by_day": {
+       "2026-12-27": 1
+      },
+      "rating": 100
+     },
+     {
+      "n": "25",
+      "count": 1,
+      "sites": 1,
+      "days": 1,
+      "weight": 6,
+      "first_seen": "2026-12-27",
+      "new": false,
+      "by_day": {
+       "2026-12-27": 1
+      },
+      "rating": 100
+     },
+     {
+      "n": "29",
+      "count": 1,
+      "sites": 1,
+      "days": 1,
+      "weight": 6,
+      "first_seen": "2026-12-27",
+      "new": false,
+      "by_day": {
+       "2026-12-27": 1
+      },
+      "rating": 100
+     },
+     {
+      "n": "59",
+      "count": 1,
+      "sites": 1,
+      "days": 1,
+      "weight": 6,
+      "first_seen": "2026-12-27",
+      "new": false,
+      "by_day": {
+       "2026-12-27": 1
+      },
+      "rating": 100
+     },
+     {
+      "n": "92",
+      "count": 1,
+      "sites": 1,
+      "days": 1,
+      "weight": 6,
+      "first_seen": "2026-12-27",
+      "new": false,
+      "by_day": {
+       "2026-12-27": 1
+      },
+      "rating": 100
+     }
+    ]
+   }
   }
  ],
  "sources": [
@@ -1685,9 +1957,31 @@
   },
   {
    "url": "https://www.maneedee.com/lekded/",
-   "name": "เลขเด็ดงวดนี้ 2 มกราคม 2570 (2 ม.ค. 70) 8 สูตร ฝัน จันทรคติ ปฏิทินจีน กำลังวัน ส",
+   "name": "เลขเด็ดงวดนี้ 2 มกราคม 2570 (เลื่อนจาก 1 ม.ค. 70) 8 สูตร ฝัน จันทรคติ ปฏิทินจีน ",
    "ok": true,
-   "voices": []
+   "voices": [
+    {
+     "name": "maneedee",
+     "up_digits": [
+      "2",
+      "1",
+      "5",
+      "9"
+     ],
+     "up_sets": [],
+     "down_digits": [],
+     "down_pairs": [
+      "25",
+      "10",
+      "59",
+      "29",
+      "92"
+     ],
+     "copy": false,
+     "day": "2026-12-27",
+     "src": "https://www.maneedee.com/lekded/"
+    }
+   ]
   },
   {
    "url": "https://www.thailotteryup.com/",
